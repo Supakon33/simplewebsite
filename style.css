@@ -1,0 +1,231 @@
+body {
+    background-color: black;
+    margin: 20px;
+    padding: 100px;
+}
+
+main {
+    background-color: #3d3c3d;
+    height: 100vh;
+    padding: 100px;
+
+}
+
+span {
+    font-size: 200px;
+    text-shadow: 2px 2px 20px black;
+    color: #fff;
+    font-family: 'Arial';
+    text-transform: uppercase;
+    display: inline-block;
+    transform: rotateY(0deg);
+    transition: 0.5s;
+    animation: bounce 0.4s ease infinite alternate;
+    position: relative;
+    left: 45%;
+}
+
+h1 span:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+h1 span:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+h1 span:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+h1 span:nth-child(5) {
+    animation-delay: 0.6s;
+}
+
+h1 span:nth-child(6) {
+    animation-delay: 0.8s;
+}
+
+
+@keyframes bounce {
+    100% {
+        top: -20px;
+        text-shadow: 0 1px 0 #212020,
+            0 2px 0 #232222,
+            0 3px 0 #161616,
+            0 4px 0 #121212,
+            0 5px 0 #000000,
+            0 6px 0 #000000,
+            0 7px 0 #000000,
+            0 8px 0 #000000;
+    }
+}
+
+.Container1 {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 1100px;
+    height: 2000px;
+    padding: 200px;
+    background-color: #535053;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.Container1:hover {
+    transform: scale(1.1);
+    opacity: 95%;
+}
+
+
+.img img {
+    width: 1000px;
+    height: 1000px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    border: 10px solid #fff;
+}
+
+
+.contact {
+    color: #fff;
+    font-size: 65px;
+    margin-top: 20px;
+
+}
+
+.contact a {
+    text-decoration: none;
+    display: inline-block;
+    color: #fff;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    color: #4b0082;
+    transform: scale(1.2);
+}
+
+.name {
+    color: #f0f4f0;
+    text-decoration: none;
+    font-size: 120px;
+    text-shadow: 2px 2px 30px black;
+    margin: 50px 0px 20px;
+}
+
+.Container2 {   
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 2200px;
+    height: 750px;
+    background-color: #535053;
+    position: relative;
+    bottom: 2300px;
+    left: 1500px;
+    margin: 0px 300px;
+    border-radius: 50px;
+    transition: 0.3s;
+
+}
+.Container2:hover{
+    transform: scale(1.2);
+}
+
+.Container2 h2 {
+    font-size: 65px;
+    background-color: #32113d;    
+    color: #efeaf3;
+    margin: 50px 100px;
+    border: 10px #000000 solid ;
+    display: inline-block;
+    padding: 20px;
+    border-radius: 50px;
+}
+.Container2 p{
+    color: white;
+    max-width: 2000px;
+    margin: 0px 100px;
+    font-size: 60px;
+    line-height: 1.6;
+}
+.Container3 {   
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 2200px;
+    height: 1290px;
+    background-color: #535053;
+    position: relative;
+    bottom: 2300px;
+    left: 1500px;
+    margin: 100px 300px;
+    border-radius: 50px;
+    transition: 0.3s;
+
+}
+.Container3 h2 {
+    font-size: 65px;
+    background-color: #32113d;    
+    color: #efeaf3;
+    margin: 50px 100px 20px;
+    border: 10px #000000 solid ;
+    display: inline-block;
+    padding: 20px;
+    border-radius: 50px;
+}
+.Container3 p{
+    color: white;
+    max-width: 2000px;
+    margin: 40px 100px 5px;
+    font-size: 60px;
+    line-height: 1.6;
+    
+}
+.Container3 h3{
+    font-size: 62px;
+    color: #fff;
+    margin: 20px 100px 0px;
+    text-decoration: underline;
+
+}
+.Container3:hover{
+    transform: scale(1.2);
+}
+.Container4 {   
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 1200px;
+    height: 2000px;
+    background-color: #535053;
+    position: relative;
+    bottom: 4500px;
+    left: 3900px;
+    margin: 0px 300px;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+.Container4 h2 {
+    font-size: 65px;
+    background-color: #32113d;    
+    color: #efeaf3;
+    margin: 50px 100px 20px;
+    border: 10px #000000 solid ;
+    display: inline-block;
+    padding: 20px;
+    border-radius: 50px;
+}
+.Container4 p{
+    color: white;
+    max-width: 2000px;
+    margin: 40px 100px 5px;
+    font-size: 60px;
+    line-height: 1.6;
+    
+}
+.Container4 h3{
+    font-size: 62px;
+    color: #fff;
+    margin: 20px 100px 0px;
+    /* text-decoration: underline; */
+}  
+.Container4:hover{
+    transform: scale(1.2);
+
+}  
